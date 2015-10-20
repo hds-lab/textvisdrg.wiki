@@ -21,7 +21,7 @@ For the first time user, please run
 ```
 fab load_test_data
 ```
-before fab runserver
+before fab runserver and log in with admin/admin
 
 
 Enable keyword functions
@@ -36,7 +36,7 @@ Then run
 python manage.py run_tweet_parser <dataset_id> <output_folder> -p <full_path_of_twitter_parser>
 ```
 
-For example, assuming the dataset id to be 1, and the twitter parser path to be /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2. Then the command should be
+For example, assuming the dataset id to be 1, and the full twitter parser directory path to be /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2. Then the command should be
 
 ```
 python manage.py run_tweet_parser 1 ../datasets/influenza -p /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2
