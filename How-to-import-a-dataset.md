@@ -1,0 +1,55 @@
+Basic importing
+----------------------
+
+```
+cd msgvis
+python manage.py import_corpus <dataset_file> 
+```
+
+For example:
+```
+python manage.py import_corpus ../datasets/flu_influenza.json
+```
+
+After running it, you should be able to use
+```
+fab runserver
+```
+to see the basic interface
+
+For the first time user, please run
+```
+fab load_test_data
+```
+before fab runserver
+
+
+Enable keyword functions
+-----------------------------
+
+### Run twitter parser
+
+Please download the [Twitter tokenizer and POS tagger](https://ark-tweet-nlp.googlecode.com/files/ark-tweet-nlp-0.3.2.tgz) and untar it to some where (e.g. ~/textvisdrg/datasets/)
+
+Then run
+```
+python manage.py run_tweet_parser <dataset_id> <output_folder> -p <full_path_of_twitter_parser>
+```
+
+For example, assuming the dataset id to be 1, and the twitter parser path to be /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2. Then the command should be
+
+```
+python manage.py run_tweet_parser 1 ../datasets/influenza -p /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2
+```
+
+### Import twitter parser results
+
+After the previous step finishes, import the results by the following command:
+```
+python manage.py build_tweet_dictionary <dataset_id>
+```
+
+### Do pre-calculation
+```
+python manage.py precalc_categorical_distribution <dataset_id>
+```
