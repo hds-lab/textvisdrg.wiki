@@ -42,11 +42,18 @@ For example, assuming the dataset id to be 1, and the full twitter parser direct
 python manage.py run_tweet_parser 1 ../datasets/influenza -p /home/vagrant/textvisdrg/datasets/ark-tweet-nlp-0.3.2
 ```
 
+This will dump messages into a series of .json files in ../datasets/influenza folder, and then it will automatically create two folders, parsed_tweets and converted_tweets, under that 
+
 ### Import twitter parser results
 
 After the previous step finishes, import the results by the following command:
 ```
-python manage.py build_tweet_dictionary <dataset_id>
+python manage.py build_tweet_dictionary <dataset_id> <output_files_with_id_from_the_previous_step>
+```
+
+For example, the corresponding command of the setup above should be
+```
+python manage.py build_tweet_dictionary 1 ../datasets/influenza/converted_tweets/*.id
 ```
 
 ### Do pre-calculation
