@@ -21,7 +21,13 @@ For the first time user, please run
 ```
 fab load_test_data
 ```
+and
+```
+fab load_fixtures
+```
+
 before fab runserver and log in with admin/admin
+
 
 
 Enable keyword functions
