@@ -5,7 +5,3 @@ in the path ~/textvisdrg/msgvis
 ```
 python manage.py supervisor &
 ```
-
-```
-fab restart_webserver
-```
