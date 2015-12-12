@@ -35,7 +35,13 @@ Enable keyword functions
 
 ### Run twitter parser
 
-Please download the [Twitter tokenizer and POS tagger](https://ark-tweet-nlp.googlecode.com/files/ark-tweet-nlp-0.3.2.tgz) and untar it to some where (e.g. ~/textvisdrg/datasets/)
+Please make sure you have Java installed on your machine.
+```
+sudo apt-get install default-jre
+```
+(The password for the vagrant root is "vagrant")
+
+Please download the [Twitter tokenizer and POS tagger](https://ark-tweet-nlp.googlecode.com/files/ark-tweet-nlp-0.3.2.tgz) and untar it to some where (e.g. ~/textvisdrg/datasets/). 
 
 Then run
 ```
