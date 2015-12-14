@@ -37,3 +37,7 @@ PORT=<designed_port>
 
 Make sure the upstream in the /etc/nginx/conf.d is referencing to the same port of Gunicorn port.
 Also, make sure the ALLOW_HOSTS has the domain name we specify in the nginx configuration files.
+
+For static files, make sure the STATIC_ROOT in the .env matches root in the nginx configuration file.
+Note that STATIC_ROOT will have /static as suffix, while the root in the nginx conf will not.
+e.g., If _STATIC_ROOT=/var/www/project/static_, then root will be _/var/www/project_
