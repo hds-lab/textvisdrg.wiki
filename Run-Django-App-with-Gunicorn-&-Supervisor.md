@@ -41,3 +41,10 @@ Also, make sure the ALLOW_HOSTS has the domain name we specify in the nginx conf
 For static files, make sure the STATIC_ROOT in the .env matches root in the nginx configuration file.
 Note that STATIC_ROOT will have /static as suffix, while the root in the nginx conf will not.
 e.g., If _STATIC_ROOT=/var/www/project/static_, then root will be _/var/www/project_.
+
+=================
+
+The final step should be
+```
+fab supervisor &
+```
